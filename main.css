@@ -1,7 +1,51 @@
 body,
 html {
   /* height:100%; */
-
   margin: 0px;
   padding: 0px;
+}
+
+body {
+  display: grid;
+}
+
+header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin: 20px;
+}
+
+nav ul {
+  display: flex;
+  flex-direction: row;
+  list-style: none;
+  gap: 20px;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+.store-item img,
+.store-item p {
+  display: flex;
+  flex-direction: column;
+  margin: 10px;
+}
+
+.store-item span {
+  margin: 10px;
+}
+
+.store-item img {
+  align-self: center;
+  width: auto;
+  height: 250px;
+}
+
+footer {
+  margin: 20px;
 }
